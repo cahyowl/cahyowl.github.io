@@ -1,24 +1,38 @@
 ---
 layout: default
 title: Blog
-description: Notes by Cahyo Widoko Laksono on research, graduate school and sustainability.
+description: Notes by Cahyo Widoko Laksono on research, graduate study and scholarships, and media features of his work.
 ---
 
 # Blog
 
-<p class="note">Notes on research practice, graduate school and sustainability. Longer essays and opinion pieces are on <a href="https://cahyowl.medium.com/">Medium</a>.</p>
+<p class="note">Notes on research, graduate study and scholarships. Longer essays and opinion pieces are on <a href="https://cahyowl.medium.com/">Medium</a>.</p>
+
+## Posts
 
 <div class="post-list">
   <article class="post-item">
-    <h3><a href="{{ '/posts/placeholder-post.html' | relative_url }}">Post title</a> <span class="tag-placeholder">Placeholder</span></h3>
-    <p class="post-meta">Date</p>
-    <p>One- or two-sentence summary of the post. Duplicate this block for each new post and link it to a file in the <code>posts/</code> folder.</p>
+    <h3><a href="{{ '/posts/adb-jsp-scholarship.html' | relative_url }}">Applying to the ADB–Japan Scholarship Program at The University of Tokyo: research plan, supervisor and documents</a></h3>
+    <p class="post-meta">5 December 2026</p>
+    <p>A practical guide to the ADB–JSP application through the Graduate School of Frontier Sciences: checking eligibility, approaching a prospective supervisor, writing a research plan that can be completed in two years, and preparing documents and recommendation letters in time.</p>
+  </article>
+</div>
+
+<p class="soon-block">More posts on research practice and life as an international doctoral student in Japan are coming soon.</p>
+
+## Featured in media
+
+<div class="post-list">
+  <article class="post-item">
+    <h3><a href="https://www3.nhk.or.jp/nhkworld/en/shows/6049033/">From Pollution to Solution</a></h3>
+    <p class="post-meta">NHK WORLD-JAPAN · <a href="https://www3.nhk.or.jp/nhkworld/en/shows/chatroomjapan/"><em>Chatroom Japan</em></a> · Broadcast 28 February 2025, available online until 23 July 2027</p>
+    <p>A short feature on my interest in carbon neutrality, and on how carbon dioxide emissions in Japan and Indonesia could be captured and reused to make plastics.</p>
   </article>
 
   <article class="post-item">
-    <h3><a href="https://cahyowl.medium.com/">Essays on Medium</a></h3>
-    <p class="post-meta">Ongoing</p>
-    <p>Opinion pieces and longer essays, including writing in Indonesian.</p>
+    <h3><a href="https://www.youtube.com/watch?v=au3Kp0F1gHQ">Research introduction video from a SPRING GX student</a></h3>
+    <p class="post-meta">SPRING GX, The University of Tokyo · October 2026</p>
+    <p>A short video on my doctoral research: recovering energy and resources from waste to support the transition to net-zero emissions, through an integrated system pathway assessed over its full life cycle.</p>
   </article>
 </div>
 

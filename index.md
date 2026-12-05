@@ -22,13 +22,19 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   <dt>Nov 2026</dt>
   <dd>Our team's game won the Science Game Award at Scientific Game Jam Tokyo 2026, where I took part as the team's researcher.</dd>
   <dt>Nov 2026</dt>
-  <dd>Poster on coupled residual streams in low-carbon concrete at EcoBalance 2026, with Luthfan Adhy Lesmana (Tohoku University).</dd>
+  <dd>Presented a poster on coupled residual streams in low-carbon concrete at the 17th International Conference on EcoBalance (EcoBalance 2026), Nagoya, with Luthfan Adhy Lesmana (Tohoku University).</dd>
+  <dt>Oct 2026</dt>
+  <dd>The SPRING GX programme at The University of Tokyo published a <a href="https://www.youtube.com/watch?v=au3Kp0F1gHQ">video introducing my research</a>.</dd>
   <dt>Sep 2026</dt>
   <dd>Our systematic review and adaptive LCSA framework for waste-to-energy in developing countries was published in <a href="https://doi.org/10.1016/j.cesys.2026.100472"><em>Cleaner Environmental Systems</em></a>.</dd>
   <dt>Aug 2026</dt>
   <dd>Completed a social impact field survey of informal waste pickers at TPA Benowo, Surabaya, Indonesia.</dd>
   <dt>Jun 2026</dt>
-  <dd>Presented a poster on text-mining-based social LCA screening at the 10th International Conference on Social Life Cycle Assessment (S-LCA 2026), Indonesia.</dd>
+  <dd>Presented a poster on text-mining-based social LCA screening at the 10th International Conference on Social Life Cycle Assessment (S-LCA 2026), Bogor, Indonesia, and was invited to submit a full paper.</dd>
+  <dt>Sep 2025</dt>
+  <dd>Gave oral and poster presentations at the 12th International Conference on Life Cycle Management (LCM 2025), Palermo, Italy.</dd>
+  <dt>Feb 2025</dt>
+  <dd>Featured in <a href="https://www3.nhk.or.jp/nhkworld/en/shows/6049033/">“From Pollution to Solution”</a> on NHK WORLD-JAPAN's <em>Chatroom Japan</em>, talking about reusing CO₂ emissions to produce plastics in Japan and Indonesia.</dd>
   <dt>2025</dt>
   <dd>Joined the Social Systems Division at <a href="https://www.nies.go.jp/index-e.html">NIES</a> as a research assistant.</dd>
   <dt>2024</dt>
@@ -39,7 +45,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 
 ## Publications
 
-<p class="note">Journal articles, newest first. <span class="placeholder" title="Placeholder: add the Google Scholar link in _config.yml once the profile is public">Full list on Google Scholar</span>.</p>
+<p class="note">Journal articles, newest first. Full list on <a href="https://scholar.google.com/citations?user=wsYOMogAAAAJ&hl=en">Google Scholar</a>.</p>
 
 <div class="publication-list">
   <article class="publication">
@@ -49,13 +55,13 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   </article>
 
   <article class="publication">
-    <p class="publication-title">Performance evaluation of water filter made from oyong (<em>Luffa cylindrica</em>) fiber coated with silver nanoparticles for coliform bacteria removal in wastewater</p>
+    <p class="publication-title"><a href="https://doi.org/10.4028/www.scientific.net/amm.898.9">Performance evaluation of water filter made from oyong (<em>Luffa cylindrica</em>) fiber coated with silver nanoparticles for coliform bacteria removal in wastewater</a></p>
     <p class="publication-authors">Any Nurmiyanto, Lina Ika Ardhayanti, Annisa Wigati, <strong>Cahyo Laksono</strong></p>
-    <p class="publication-meta"><strong>Applied Mechanics and Materials 2020</strong> · Vol. 898, 9–15 · <span class="placeholder" title="Placeholder: add DOI link">DOI link</span></p>
+    <p class="publication-meta"><strong>Applied Mechanics and Materials 2020</strong> · Vol. 898, 9–15</p>
   </article>
 </div>
 
-<p class="placeholder-block">Placeholder — manuscripts under review and in preparation will be listed here once submitted or accepted.</p>
+<p class="soon-block">Further manuscripts are under review and in preparation, and will be listed here as they are published.</p>
 
 ## Presentations
 
@@ -63,17 +69,21 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   <article class="publication">
     <p class="publication-title">Hacking the substitution ceiling: Coupled residual streams in low-carbon concrete</p>
     <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Luthfan Adhy Lesmana</p>
-    <p class="publication-meta"><strong>EcoBalance 2026</strong> · Poster · <span class="placeholder" title="Placeholder: venue, date, poster PDF">details</span></p>
+    <p class="publication-meta"><strong>EcoBalance 2026</strong> · 17th Biennial International Conference on EcoBalance · Nagoya, Japan · November 2026 · Poster, with full paper submitted for the awards</p>
   </article>
 
   <article class="publication">
-    <p class="publication-title"><span class="placeholder" title="Placeholder: replace with the exact poster title">Text-mining to social-score: BERT-based screening of social impacts for waste-to-energy infrastructure</span></p>
+    <p class="publication-title">Text-Mining to Social-Score: BERT-based automated social impact assessment for waste-to-energy infrastructure in developing economies</p>
     <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Yasuaki Hijioka, Minoru Fujii, Kenichi Nakajima, Aya Yoshida</p>
-    <p class="publication-meta"><strong>S-LCA 2026</strong> · 10th International Conference on Social Life Cycle Assessment · Poster</p>
+    <p class="publication-meta"><strong>S-LCA 2026</strong> · 10th International Conference on Social Life Cycle Assessment · Bogor, Indonesia · June 2026 · Poster, invited full paper</p>
+  </article>
+
+  <article class="publication">
+    <p class="publication-title">Exploring feasibility of life cycle sustainability assessment for decarbonizing waste-to-energy systems: Global insights and developing country perspectives</p>
+    <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Minoru Fujii, Yasuaki Hijioka, Kenichi Nakajima</p>
+    <p class="publication-meta"><strong>LCM 2025</strong> · 12th International Conference on Life Cycle Management · Palermo, Italy · September 2025 · Oral and poster presentations</p>
   </article>
 </div>
-
-<p class="placeholder-block">Placeholder — invited talks and oral presentations (title, event, date, slides link).</p>
 
 ## Current Projects
 
@@ -136,4 +146,4 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 
 ## Beyond research
 
-I write essays and opinion pieces on [Medium](https://cahyowl.medium.com/), and occasional notes on research practice on the [blog]({{ '/blog.html' | relative_url }}). Earlier, I co-founded Zero Waste UII and contributed to Indonesia's national Sustainable Consumption and Production framework.
+I write essays and opinion pieces on [Medium](https://cahyowl.medium.com/), and notes on research and graduate study, together with media features of my work, on the [blog]({{ '/blog.html' | relative_url }}).

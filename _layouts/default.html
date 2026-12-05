@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fbfaf7">
+    <meta name="theme-color" content="#ffffff">
     {% seo %}
     <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
     <script>
@@ -34,7 +34,7 @@
           <p class="role">PhD Candidate · <a href="https://www.k.u-tokyo.ac.jp/en/">The University of Tokyo</a> · <a href="https://www.nies.go.jp/index-e.html">NIES</a></p>
           <p class="contact"><a href="mailto:{{ site.email }}">cahyo.widokolaksono [at] gmail.com</a></p>
           <nav class="social-links" aria-label="Profile links">
-            {% if site.links.scholar != "" %}<a href="{{ site.links.scholar }}">Scholar</a>{% else %}<span class="placeholder-link" title="Placeholder: add Google Scholar URL in _config.yml">Scholar</span>{% endif %}<span class="sep">/</span>
+            <a href="{{ site.links.scholar }}">Scholar</a><span class="sep">/</span>
             <a href="{{ site.links.orcid }}">ORCID</a><span class="sep">/</span>
             <a href="{{ site.links.github }}">GitHub</a><span class="sep">/</span>
             <a href="{{ site.links.linkedin }}">LinkedIn</a><span class="sep">/</span>

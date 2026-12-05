@@ -9,9 +9,9 @@ lang: en-US
 logo: "/assets/img/profile.jpg"
 cv: "/CAHYO_LAKSONO_CV_2026.pdf"
 
-# Profile links (empty value = placeholder, shown greyed out)
+# Profile links shown under the name
 links:
-  scholar: ""          # TODO: Google Scholar profile URL
+  scholar: "https://scholar.google.com/citations?user=wsYOMogAAAAJ&hl=en"
   orcid: "https://orcid.org/0009-0008-6443-2458"
   github: "https://github.com/cahyowl"
   linkedin: "https://www.linkedin.com/in/cahyowl/"

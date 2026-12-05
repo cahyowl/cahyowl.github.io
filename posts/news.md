@@ -23,6 +23,4 @@ description: Earlier news and updates from Cahyo Widoko Laksono.
   <dd>Graduated in Environmental Engineering from Universitas Islam Indonesia with the Outstanding Student Award.</dd>
 </dl>
 
-<p class="placeholder-block">Placeholder — add further dated updates here as they move off the home page.</p>
-
 <p class="post-back"><a href="{{ '/' | relative_url }}">← Back to home</a></p>
