@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbfaf7">
+    {% seo %}
+    <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+    <script>
+      (function () {
+        var stored = null;
+        try { stored = localStorage.getItem('theme'); } catch (e) {}
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="site-shell">
+      <header class="profile" aria-label="Site header">
+        <a class="profile-photo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">
+          <img src="{{ site.logo | relative_url }}" alt="Portrait of Cahyo Widoko Laksono" width="220" height="220">
+        </a>
+        <div class="profile-copy">
+          <div class="name-row">
+            <a class="site-name" href="{{ '/' | relative_url }}">Cahyo W. Laksono</a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+              <span aria-hidden="true">◐</span>
+            </button>
+          </div>
+          <p class="role">PhD Candidate · <a href="https://www.k.u-tokyo.ac.jp/en/">The University of Tokyo</a> · <a href="https://www.nies.go.jp/index-e.html">NIES</a></p>
+          <p class="contact"><a href="mailto:{{ site.email }}">cahyo.widokolaksono [at] gmail.com</a></p>
+          <nav class="social-links" aria-label="Profile links">
+            {% if site.links.scholar != "" %}<a href="{{ site.links.scholar }}">Scholar</a>{% else %}<span class="placeholder-link" title="Placeholder: add Google Scholar URL in _config.yml">Scholar</span>{% endif %}<span class="sep">/</span>
+            <a href="{{ site.links.orcid }}">ORCID</a><span class="sep">/</span>
+            <a href="{{ site.links.github }}">GitHub</a><span class="sep">/</span>
+            <a href="{{ site.links.linkedin }}">LinkedIn</a><span class="sep">/</span>
+            <a href="{{ site.links.medium }}">Medium</a>
+          </nav>
+          <nav class="site-nav" aria-label="Site navigation">
+            <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Research</a>
+            <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' %} aria-current="page"{% endif %}>Blog</a>
+            <a href="{{ site.cv | relative_url }}">CV</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="content" class="content">
+        {{ content }}
+      </main>
+
+      <footer class="site-footer">
+        <p>© <span id="current-year">2026</span> Cahyo Widoko Laksono.</p>
+        <p>Layout adapted from <a href="https://github.com/eugenielai/eugenielai.github.io">Eugenie Y. Lai’s homepage</a> (itself adapted from <a href="https://github.com/PingchuanMa/PingchuanMa.github.io">Pingchuan Ma’s</a>). Previous theme by <a href="https://github.com/orderedlist">orderedlist</a>.</p>
+      </footer>
+    </div>
+
+    <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  </body>
+</html>

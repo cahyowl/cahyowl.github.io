@@ -1,0 +1,37 @@
+# Site settings
+title: "Cahyo W. Laksono"
+author: "Cahyo Widoko Laksono"
+email: "cahyo.widokolaksono@gmail.com"
+description: "Cahyo Widoko Laksono — doctoral researcher at The University of Tokyo and NIES working on life cycle sustainability assessment and decarbonization pathways for waste-to-energy systems."
+url: "https://cahyowl.github.io"
+baseurl: ""
+lang: en-US
+logo: "/assets/img/profile.jpg"
+cv: "/CAHYO_LAKSONO_CV_2026.pdf"
+
+# Profile links (empty value = placeholder, shown greyed out)
+links:
+  scholar: ""          # TODO: Google Scholar profile URL
+  orcid: "https://orcid.org/0009-0008-6443-2458"
+  github: "https://github.com/cahyowl"
+  linkedin: "https://www.linkedin.com/in/cahyowl/"
+  medium: "https://cahyowl.medium.com/"
+
+# Build
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
