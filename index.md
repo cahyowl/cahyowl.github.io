@@ -21,7 +21,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   <dt>Nov 2026</dt>
   <dd>Our team's game won the Science Game Award at <a href="https://jp-minerals.org/scientificgamejam/en/">Scientific Game Jam Tokyo 2026</a>, where I took part as the team's researcher.</dd>
   <dt>Nov 2026</dt>
-  <dd>Presented a poster on coupled residual streams in low-carbon concrete at the 17th International Conference on EcoBalance (EcoBalance 2026), Nagoya.</dd>
+  <dd>Presented a poster on coupled residual streams in low-carbon concrete at the 17th International Conference on EcoBalance (EcoBalance 2026), Nagoya, Japan.</dd>
   <dt>Oct 2026</dt>
   <dd>The SPRING GX programme at The University of Tokyo published a <a href="https://www.youtube.com/watch?v=au3Kp0F1gHQ">video introducing my research</a>.</dd>
   <dt>Sep 2026</dt>
@@ -29,7 +29,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   <dt>Aug 2026</dt>
   <dd>Completed a social impact field survey of informal waste pickers at TPA Benowo, Surabaya, Indonesia.</dd>
   <dt>Jun 2026</dt>
-  <dd>Presented a poster on text-mining-based social LCA screening at the 10th International Conference on Social Life Cycle Assessment (S-LCA 2026), Bogor, Indonesia, and was invited to submit a full paper.</dd>
+  <dd>Presented a poster on text-mining-based social LCA screening at the 10th International Conference on Social Life Cycle Assessment (S-LCA 2026), Bogor, Indonesia.</dd>
   <dt>Sep 2025</dt>
   <dd>Gave oral and poster presentations at the 12th International Conference on Life Cycle Management (LCM 2025), Palermo, Italy.</dd>
   <dt>Feb 2025</dt>
