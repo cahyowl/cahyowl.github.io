@@ -10,9 +10,8 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 <div class="research-interests" aria-label="Research interests">
   <span>Life cycle sustainability assessment</span>
   <span>Waste-to-energy systems</span>
-  <span>Decarbonization pathways</span>
-  <span>Social LCA</span>
-  <span>Carbon pricing</span>
+  <span>Decarbonization</span>
+  <span>Sustainability</span>
   <span>Circular economy</span>
 </div>
 
@@ -20,9 +19,9 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 
 <dl class="news-list">
   <dt>Nov 2026</dt>
-  <dd>Our team's game won the Science Game Award at Scientific Game Jam Tokyo 2026, where I took part as the team's researcher.</dd>
+  <dd>Our team's game won the Science Game Award at <a href="https://jp-minerals.org/scientificgamejam/en/">Scientific Game Jam Tokyo 2026</a>, where I took part as the team's researcher.</dd>
   <dt>Nov 2026</dt>
-  <dd>Presented a poster on coupled residual streams in low-carbon concrete at the 17th International Conference on EcoBalance (EcoBalance 2026), Nagoya, with Luthfan Adhy Lesmana (Tohoku University).</dd>
+  <dd>Presented a poster on coupled residual streams in low-carbon concrete at the 17th International Conference on EcoBalance (EcoBalance 2026), Nagoya.</dd>
   <dt>Oct 2026</dt>
   <dd>The SPRING GX programme at The University of Tokyo published a <a href="https://www.youtube.com/watch?v=au3Kp0F1gHQ">video introducing my research</a>.</dd>
   <dt>Sep 2026</dt>
