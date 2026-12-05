@@ -3,7 +3,7 @@ layout: default
 description: Cahyo Widoko Laksono is a doctoral researcher at The University of Tokyo and NIES working on life cycle sustainability assessment and decarbonization pathways for waste-to-energy systems.
 ---
 
-<p class="lede">I am a doctoral researcher in the <a href="https://envsys.k.u-tokyo.ac.jp/">Department of Environment Systems</a> at The University of Tokyo and a research assistant at the <a href="https://www.nies.go.jp/index-e.html">National Institute for Environmental Studies (NIES)</a>, Japan. My research concerns <strong>energy and resource recovery from waste</strong> and how it can contribute to <strong>national decarbonization pathways</strong>, assessed through <strong>life cycle sustainability assessment</strong>.</p>
+<p class="lede">I am a doctoral researcher in the <a href="https://envsys.k.u-tokyo.ac.jp/">Department of Environment Systems</a> at The University of Tokyo and a research assistant at the <a href="https://www.nies.go.jp/index-e.html">National Institute for Environmental Studies (NIES)</a>, Japan. My research focuses on <strong>energy and resource recovery from waste</strong> and how it can contribute to <strong>national decarbonization pathways</strong>, assessed through <strong>life cycle sustainability assessment</strong>.</p>
 
 My doctoral work develops phased waste-to-energy pathways for Indonesia's net-zero 2060 transition and an Adaptive Life Cycle Sustainability Assessment (Adaptive-LCSA) framework that evaluates them across environmental, economic, social and circularity dimensions. I am a member of the [Transition to a Cycle-Oriented Society (TCOS) Laboratory](https://envsys.k.u-tokyo.ac.jp/tcos/), supervised by [Prof. Yasuaki Hijioka](https://www.nies.go.jp/researchers-e/100063.html), [Prof. Minoru Fujii](https://www.nies.go.jp/researchers-e/100228.html) and [Prof. Kenichi Nakajima](https://www.nies.go.jp/researchers-e/204302.html), and my doctoral study is supported by the JST SPRING GX fellowship. Before my PhD, I completed a Master of Environmental Studies at The University of Tokyo under the ADB–Japan Scholarship Program, worked as a data analyst at Indonesia's Ministry of Environment and Forestry, and received a B.Eng. in Environmental Engineering from Universitas Islam Indonesia.
 
@@ -67,7 +67,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 <div class="publication-list">
   <article class="publication">
     <p class="publication-title">Hacking the substitution ceiling: Coupled residual streams in low-carbon concrete</p>
-    <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Luthfan Adhy Lesmana</p>
+    <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Luthfan Adhy Lesmana, Ahmad Aki Muhaimin, Yasuaki Hijioka, Minoru Fujii, Kenichi Nakajima</p>
     <p class="publication-meta"><strong>EcoBalance 2026</strong> · 17th Biennial International Conference on EcoBalance · Nagoya, Japan · November 2026 · Poster, with full paper submitted for the awards</p>
   </article>
 
@@ -97,7 +97,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   </div>
   <div class="project">
     <p class="project-title">Social impacts of waste-to-energy integration: field evidence from TPA Benowo</p>
-    <p class="project-desc">Primary survey of informal waste pickers at an operating gasification plant in Surabaya, used to calibrate social LCA indicators for the informal-sector transition.</p>
+    <p class="project-desc">Primary survey of informal waste pickers at an operating gasification plant in Surabaya, used to calibrate social LCA indicators for the informal-sector transition, with Nadia Oktiarsy. SPRING GX self-directed project.</p>
   </div>
   <div class="project">
     <p class="project-title">Text-Mining to Social-Score (TMSS)</p>
@@ -109,7 +109,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   </div>
   <div class="project">
     <p class="project-title">DecarBond: coupled residual streams in low-carbon concrete</p>
-    <p class="project-desc">Carbon budgets and break-even conditions for concrete combining MSW-derived insulators and recycled plastic lattices, with Luthfan Adhy Lesmana.</p>
+    <p class="project-desc">Carbon budgets and break-even conditions for concrete combining MSW-derived insulators and recycled plastic lattices, with Luthfan Adhy Lesmana. SPRING GX self-directed project.</p>
   </div>
   <div class="project">
     <p class="project-title">Mangrove blue carbon economics in Indonesia</p>
