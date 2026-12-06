@@ -5,7 +5,7 @@ date: 2026-12-06
 description: An annotated one-page statement of purpose and two-page research plan for a master's application to The University of Tokyo through the ADB–Japan Scholarship Program, with notes on the online meetings with prospective supervisors and what I would write differently today.
 ---
 
-In my [earlier post on the ADB–JSP]({{ '/posts/adb-jsp-scholarship.html' | relative_url }}) I described the application process step by step. This post goes one level deeper and shows how the two most important documents can be written: the one-page statement of purpose for the scholarship, and the two-page research plan I discussed with my future supervisors. It is inspired by Eugenie Lai's [annotated statement of purpose](https://eugenielai.github.io/posts/another-annotated-sop.html), which does the same for a PhD application in computer science. The documents below are based on my application, rewritten for this post so they can serve as clean examples.
+In my [earlier post on the ADB–JSP]({{ '/posts/adb-jsp-scholarship.html' | relative_url }}) I described the application process step by step. This post goes one level deeper and shows how the two most important documents can be written: the one-page statement of purpose for the scholarship, and the two-page research plan I discussed with my future supervisors. The documents below are based on my application, rewritten for this post so they can serve as clean examples.
 
 ## Before we start
 
