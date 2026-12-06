@@ -12,6 +12,12 @@ description: Notes by Cahyo Widoko Laksono on research, graduate study and schol
 
 <div class="post-list">
   <article class="post-item">
+    <h3><a href="{{ '/posts/annotated-sop-research-plan.html' | relative_url }}">Writing the statement of purpose and research plan for a master's in Japan: my example, explained</a></h3>
+    <p class="post-meta">6 December 2026</p>
+    <p>A one-page statement of purpose and a two-page research plan for a master's application through the ADB–JSP, annotated line by line, with notes on the online meeting with prospective supervisors and what I would write differently today.</p>
+  </article>
+
+  <article class="post-item">
     <h3><a href="{{ '/posts/why-phd-and-topic-change.html' | relative_url }}">Why I stayed for a PhD, and why my topic changed</a></h3>
     <p class="post-meta">6 December 2026</p>
     <p>A reflection on moving from mangrove restoration and climate change in my master's to waste-to-energy and decarbonization in my PhD, on working as a research assistant between science and implementation, and on why an interdisciplinary view matters.</p>
