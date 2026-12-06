@@ -12,6 +12,12 @@ description: Notes by Cahyo Widoko Laksono on research, graduate study and schol
 
 <div class="post-list">
   <article class="post-item">
+    <h3><a href="{{ '/posts/why-phd-and-topic-change.html' | relative_url }}">Why I stayed for a PhD, and why my topic changed</a></h3>
+    <p class="post-meta">6 December 2026</p>
+    <p>A reflection on moving from mangrove restoration and climate change in my master's to waste-to-energy and decarbonization in my PhD, on working as a research assistant between science and implementation, and on why an interdisciplinary view matters.</p>
+  </article>
+
+  <article class="post-item">
     <h3><a href="{{ '/posts/adb-jsp-scholarship.html' | relative_url }}">Applying to the ADB–Japan Scholarship Program at The University of Tokyo: research plan, supervisor and documents</a></h3>
     <p class="post-meta">5 December 2026</p>
     <p>A practical guide to the ADB–JSP application through the Graduate School of Frontier Sciences: checking eligibility, approaching a prospective supervisor, writing a research plan that can be completed in two years, and preparing documents and recommendation letters in time.</p>
