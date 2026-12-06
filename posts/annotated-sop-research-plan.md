@@ -53,11 +53,11 @@ This is where many statements go generic. The committee wants to see that you ch
 
 One specific reason is enough. A list of every strength of the university reads like a brochure.
 
-### Ending with the return
+### Ending with the contribution to your country
 
-For the ADB–JSP this part is not optional. The scholarship requires you to return home, and the committee wants to see a credible plan for what you will do there.
+For the ADB–JSP this part is not optional. The scholarship is about development in your home country, and its terms include a commitment to return and work there, so the committee wants a credible picture of how you will contribute.
 
-> After completing the degree, I will return to Indonesia and apply these methods to national programmes, whether in government or in research supporting it. My aim is that rehabilitation targets are set where they deliver the most lasting benefit for coastal communities and for the climate, and that Indonesia can show this with evidence.
+> After completing the degree, I aim to contribute to Indonesia by applying these methods to national programmes, whether in government or in research supporting it. My aim is that rehabilitation targets are set where they deliver the most lasting benefit for coastal communities and for the climate, and that Indonesia can show this with evidence.
 
 It ties back to the opening problem, so the page closes the loop it opened.
 
