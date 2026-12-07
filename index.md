@@ -55,7 +55,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
 
   <article class="publication">
     <p class="publication-title"><a href="https://doi.org/10.4028/www.scientific.net/amm.898.9">Performance evaluation of water filter made from oyong (<em>Luffa cylindrica</em>) fiber coated with silver nanoparticles for coliform bacteria removal in wastewater</a></p>
-    <p class="publication-authors">Any Nurmiyanto, Lina Ika Ardhayanti, Annisa Wigati, <strong>Cahyo Laksono</strong></p>
+    <p class="publication-authors"><a href="https://www.scientific.net/author-papers/awaluddin-nurmiyanto">Awaluddin Nurmiyanto</a>*, <a href="https://www.scientific.net/author-papers/lutfia-ardhayanti">Lutfia Isna Ardhayanti</a>, <a href="https://www.scientific.net/author-papers/anisa-wigati">Anisa Wigati</a>, <a href="https://www.scientific.net/author-papers/cahyo-laksono"><strong>Cahyo Laksono</strong></a></p>
     <p class="publication-meta"><strong>Applied Mechanics and Materials 2020</strong> · Vol. 898, 9–15</p>
   </article>
 </div>
