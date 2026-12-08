@@ -48,4 +48,14 @@ description: Notes by Cahyo Widoko Laksono on research, graduate study and schol
   </article>
 </div>
 
+## Useful resources
+
+<div class="post-list">
+  <article class="post-item">
+    <h3><a href="{{ '/resources/beasiswa-adb-jsp/' | relative_url }}">Beasiswa ADB-JSP: pengalaman pribadi dan apa yang bisa dipersiapkan</a></h3>
+    <p class="post-meta">Presentasi web · Bahasa Indonesia</p>
+    <p>Perjalanan S2 saya dengan beasiswa ADB–JSP di The University of Tokyo, data penerima dari laporan tahunan ADB–JSP 2025, dan langkah persiapan yang bisa dimulai sekarang. Bisa dibaca dengan menggulir atau dibuka dalam mode presentasi.</p>
+  </article>
+</div>
+
 <p class="post-back"><a href="{{ '/' | relative_url }}">← Back to home</a></p>
