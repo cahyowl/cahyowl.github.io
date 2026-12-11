@@ -24,13 +24,13 @@ h1,h2,h3{color:var(--ink);font-weight:800;letter-spacing:-.02em;line-height:1.05
 p{margin:0}a{color:var(--sea)}img{max-width:100%;display:block}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(calc(5*var(--vw)),16px)}
 .split.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.about>.grid{gap:16px;align-content:start}.about .stack .src{margin:0}.about .pair{grid-template-columns:1fr 1fr;gap:16px}.about .card p+p{margin-top:8px}
-.about .stack{display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:12px;min-height:0}
-.about .stack .slot{min-height:180px}
+.about .stack{display:grid;grid-template-rows:auto auto auto;gap:12px;min-height:0;align-content:start}
+.about .kerja{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:end}.about .kerja .slot{width:200px;aspect-ratio:1;min-height:0!important;padding:0;border-radius:18px}.about .kerja .slot img{border-radius:18px;object-position:center!important}.about .kerja .cap{margin:0;color:var(--muted);font-size:15px;line-height:1.45}
 .slot.labfig{min-height:0!important;aspect-ratio:834/427;background:#fff;border:1px solid var(--line);padding:6px}
 .slot.labfig.has{border:1px solid var(--line);padding:6px;background:#fff}
 .slot.labfig.has>img{position:static!important;object-fit:contain!important;object-position:center!important;border-radius:12px}
-body.present .about .card{padding:14px 18px}body.present .about .card .ic{width:32px;height:32px;margin-bottom:6px}body.present .about .card h3{font-size:20px}body.present .about .card p{font-size:16px;line-height:1.5}body.present .about .stack .slot:not(.labfig){min-height:150px}
-@media(max-width:700px){.about .pair{grid-template-columns:1fr}}
+body.present .about .card{padding:14px 18px}body.present .about .card .ic{width:32px;height:32px;margin-bottom:6px}body.present .about .card h3{font-size:20px}body.present .about .card p{font-size:16px;line-height:1.5}body.present .about .kerja .slot{width:150px}
+@media(max-width:700px){.about .pair{grid-template-columns:1fr}.split.about,.split.why{grid-template-columns:1fr}.about .kerja .slot{width:min(200px,45vw)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -136,7 +136,7 @@ h3{font-size:22px;letter-spacing:-.01em;margin-bottom:6px}
 <div class="card solid"><img class="ic" src="img/ic/tokyo-tower.svg" alt=""><h3>S2 di UTokyo, Lab TCOS</h3><p>GSFS, kampus Kashiwa, dengan ADB–JSP (2022–2024), di <a href="https://envsys.k.u-tokyo.ac.jp/tcos/research.html">lab Hijioka–Fujii–Nakajima</a> (Transition to a Cycle-Oriented Society).</p><p>Fokusnya <mark>masyarakat sirkular</mark> yang hemat sumber daya dan rendah limbah, serta mitigasi dan adaptasi perubahan iklim.</p><p>Pendekatannya <mark>lintas disiplin</mark>: rekayasa sistem dan ilmu sosial. Anggotanya beragam latar belakang, tidak hanya lingkungan atau teknik lingkungan.</p></div>
 </div>
 <div class="stack">
-<figure class="slot" data-src="img/kerja.jpg" data-alt="Cahyo saat bekerja di KLHK, mengenakan helm dan rompi keselamatan">Foto masa kerja atau kunjungan lapangan di Indonesia. Simpan sebagai img/kerja.jpg</figure>
+<div class="kerja"><figure class="slot" data-src="img/kerja-wajah.jpg" data-alt="Cahyo saat bekerja di KLHK, mengenakan helm dan rompi keselamatan">Foto masa kerja. img/kerja-wajah.jpg</figure><p class="cap">Saat bekerja di KLHK, sebelum S2.</p></div>
 <figure class="slot labfig" data-src="img/lab-tcos.png" data-alt="Bagan riset Lab TCOS: analisis sistem yang menghubungkan sistem sosial-ekonomi dan lingkungan alam, dari pengelolaan sumber daya, adaptasi iklim, netralitas karbon, hingga ekonomi sirkular">Bagan riset Lab TCOS. img/lab-tcos.png</figure>
 <p class="src">Bagan: <a href="https://envsys.k.u-tokyo.ac.jp/tcos/research.html">situs Lab TCOS</a>.</p>
 </div>

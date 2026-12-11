@@ -74,7 +74,7 @@ My doctoral work develops phased waste-to-energy pathways for Indonesia's net-ze
   <article class="publication">
     <p class="publication-title">Text-Mining to Social-Score: BERT-based automated social impact assessment for waste-to-energy infrastructure in developing economies</p>
     <p class="publication-authors"><strong>Cahyo Widoko Laksono</strong>, Yasuaki Hijioka, Minoru Fujii, Kenichi Nakajima, Aya Yoshida</p>
-    <p class="publication-meta"><strong>S-LCA 2026</strong> · 10th International Conference on Social Life Cycle Assessment · Bogor, Indonesia · June 2026 · Poster, invited full paper</p>
+    <p class="publication-meta"><strong>S-LCA 2026</strong> · 10th International Conference on Social Life Cycle Assessment · Bogor, Indonesia · June 2026 · Poster</p>
   </article>
 
   <article class="publication">
