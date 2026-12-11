@@ -21,6 +21,14 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 'Plus Jakarta
 h1,h2,h3{color:var(--ink);font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
 p{margin:0}a{color:var(--sea)}img{max-width:100%;display:block}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.split.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.about>.grid{gap:16px;align-content:start}.about .stack .src{margin:0}.about .pair{grid-template-columns:1fr 1fr;gap:16px}.about .card p+p{margin-top:8px}
+.about .stack{display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:12px;min-height:0}
+.about .stack .slot{min-height:180px}
+.slot.labfig{min-height:0!important;aspect-ratio:834/427;background:#fff;border:1px solid var(--line);padding:6px}
+.slot.labfig.has{border:1px solid var(--line);padding:6px;background:#fff}
+.slot.labfig.has>img{position:static!important;object-fit:contain!important;object-position:center!important;border-radius:12px}
+body.present .about .card{padding:14px 18px}body.present .about .card .ic{width:32px;height:32px;margin-bottom:6px}body.present .about .card h3{font-size:20px}body.present .about .card p{font-size:16px;line-height:1.5}body.present .about .stack .slot:not(.labfig){min-height:150px}
+@media(max-width:700px){.about .pair{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -117,13 +125,19 @@ h3{font-size:22px;letter-spacing:-.01em;margin-bottom:6px}
 <div class="sl">
 <p class="kick">Bagian 1 · Tentang saya</p>
 <h2>Saya tidak langsung S2: ada jeda kerja</h2>
-<div class="split">
+<div class="split about">
 <div class="grid">
+<div class="grid g2 pair">
 <div class="card"><img class="ic" src="img/ic/graduation-cap.svg" alt=""><h3>S1 Teknik Lingkungan, UII</h3><p>Lulus <mark>2018</mark>.</p></div>
 <div class="card"><img class="ic" src="img/ic/briefcase.svg" alt=""><h3>Analis data di KLHK</h3><p>Bekerja <mark>2 tahun</mark>, tepat memenuhi syarat pengalaman kerja ADB–JSP.</p></div>
-<div class="card solid"><img class="ic" src="img/ic/tokyo-tower.svg" alt=""><h3>S2 di UTokyo</h3><p>GSFS, kampus Kashiwa. S2 dengan ADB–JSP (2022–2024).</p></div>
 </div>
+<div class="card solid"><img class="ic" src="img/ic/tokyo-tower.svg" alt=""><h3>S2 di UTokyo, Lab TCOS</h3><p>GSFS, kampus Kashiwa, dengan ADB–JSP (2022–2024), di <a href="https://envsys.k.u-tokyo.ac.jp/tcos/research.html">lab Hijioka–Fujii–Nakajima</a> (Transition to a Cycle-Oriented Society).</p><p>Fokusnya <mark>masyarakat sirkular</mark> yang hemat sumber daya dan rendah limbah, serta mitigasi dan adaptasi perubahan iklim.</p><p>Pendekatannya <mark>lintas disiplin</mark>: rekayasa sistem dan ilmu sosial. Anggotanya beragam latar belakang, tidak hanya lingkungan atau teknik lingkungan.</p></div>
+</div>
+<div class="stack">
 <figure class="slot" data-src="img/kerja.jpg" data-alt="Cahyo saat bekerja di KLHK, mengenakan helm dan rompi keselamatan">Foto masa kerja atau kunjungan lapangan di Indonesia. Simpan sebagai img/kerja.jpg</figure>
+<figure class="slot labfig" data-src="img/lab-tcos.png" data-alt="Bagan riset Lab TCOS: analisis sistem yang menghubungkan sistem sosial-ekonomi dan lingkungan alam, dari pengelolaan sumber daya, adaptasi iklim, netralitas karbon, hingga ekonomi sirkular">Bagan riset Lab TCOS. img/lab-tcos.png</figure>
+<p class="src">Bagan: <a href="https://envsys.k.u-tokyo.ac.jp/tcos/research.html">situs Lab TCOS</a>.</p>
+</div>
 </div>
 </div>
 <div class="sl">
